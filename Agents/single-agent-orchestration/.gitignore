@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Ignore local langgraph experiments
+langgraph/
+
+# Environment files
+.env

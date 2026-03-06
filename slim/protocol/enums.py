@@ -1,0 +1,13 @@
+from enum import Enum
+
+
+class MessageType(str, Enum):
+
+    TASK_REQUEST = "TASK_REQUEST"
+    TASK_RESPONSE = "TASK_RESPONSE"
+
+    AGENT_REGISTER = "AGENT_REGISTER"
+    AGENT_DISCOVER = "AGENT_DISCOVER"
+
+    HEARTBEAT = "HEARTBEAT"
+    ERROR = "ERROR"
